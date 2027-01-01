@@ -1,0 +1,16 @@
+{
+    "geode": "6.0.0",
+    "gd": { "win": "2.2091", "android": "2.2091" },
+    "version": "v1.0.0",
+    "id": "kanka.free-move",
+    "name": "Free Move",
+    "developer": "Kanka",
+    "description": "Editor move buttons with no step limit.",
+    "settings": {
+        "step": {
+            "type": "float",
+            "name": "Move step (blocks)",
+            "default": 1.0
+        }
+    }
+}
